@@ -1,18 +1,20 @@
-## Getting Started
+# Teste Funcionários Java
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Projeto Java desenvolvido no VS Code.
 
-## Folder Structure
+## Funcionalidades
+- Classe Pessoa
+- Classe Funcionario herdando de Pessoa
+- Inserção dos funcionários
+- Remoção de João
+- Impressão formatada
+- Aumento de 10%
+- Agrupamento por função
+- Aniversariantes dos meses 10 e 12
+- Funcionário com maior idade
+- Ordenação alfabética
+- Total dos salários
+- Cálculo de salários mínimos
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Como executar
+Abra o arquivo Principal.java e execute a aplicação no VS Code.
